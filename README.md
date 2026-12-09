@@ -2,6 +2,12 @@
 
 An Android application that allows users to search for movies and view detailed information including title, IMDB rating, actors, and poster images using the IMDB API.
 
+## Screenshots
+
+| Search | Result |
+|:---:|:---:|
+| <img src="screenshots/search.png" alt="Search screen" width="260"> | <img src="screenshots/result.png" alt="Search result for Inception with poster" width="260"> |
+
 ## Features
 
 - **Movie Search**: Search for movies by name using a simple interface
